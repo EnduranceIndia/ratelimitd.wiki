@@ -1,6 +1,6 @@
 # Getting Started
 
-###  We will be setting up a ratelimitd to allow 10 mails per minute per ip address.
+###  We will be setting up ratelimitd to allow 10 mails per minute per ip address.
 
 ### Assumptions
   - You already have postfix server installed and configured.
