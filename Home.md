@@ -9,9 +9,6 @@ Welcome to the ratelimitd wiki!
 
 ratelimitd is a lightweight rate limiting daemon based on the policyd protocol provided by [Postfix](http://www.postfix.org). It is similar to the way policyd/cluebringer programs except that this is written in python and uses [Redis](http://redis.io) as its data store for speed.
 
-### Version
-1.0
-
 ### Installation
 
 For RHEL based systems
