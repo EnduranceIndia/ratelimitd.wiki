@@ -37,7 +37,6 @@ ratelimitd needs the following packages/libs
 ### Todo
 
 * Add more Lookup Types For Profile
-    *   postgresql
     *   mysql
 
 ### License
